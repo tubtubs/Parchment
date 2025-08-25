@@ -1,1 +1,2 @@
 Originally downloaded from this repo https://github.com/ericraio/vanilla-wow-addons/tree/master/p/Parchment
+Made a small change to the font used in the textbox so it's legible with ShaguTweaks darkmode

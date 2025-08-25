@@ -390,7 +390,7 @@
 												this:SetFocus();
 											</OnClick>
 										</Scripts>
-										<FontString inherits="ItemTextFontNormal"/>
+										<FontString inherits="GameFontHighlight"/>
 									</EditBox>
 								</Frames>
 								<Scripts>
